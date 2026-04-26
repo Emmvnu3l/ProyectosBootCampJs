@@ -1,0 +1,4 @@
+ES6 mejora JavaScript con variables de bloque, funciones flecha, clases, destructuring y template strings.
+Esto hace el código más corto, legible y fácil de mantener que en versiones anteriores.
+async/await es más útil cuando se quiere escribir flujo asíncrono con formato parecido al código síncrono.
+También ayuda a manejar varias operaciones con menos anidación que usando solo .then().

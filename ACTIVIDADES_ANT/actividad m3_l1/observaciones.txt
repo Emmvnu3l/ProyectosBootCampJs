@@ -1,0 +1,7 @@
+1.-json vs object 
+js es una estructura de datos que vive dentro de la memoria del navegador, puede contener funciones variables o logicas, las llaves no requieren comillas, usado para la logica del codigo, mientras que JSON posee un formato de texto plano, se utiliza para el transporte de datos, tanto el envio o rebirlos, solo contiene datos, las llaves llevan comillas y su principal uso es enviar datos entre servidor cliente o viceversa.
+2.- Her. Pol vs objects literales.
+objetos literales utilizados en datos rapidos, mientras que cuando el sistema crece las clases son requeridas.
+mientras que las clases gracias a los pilares fundamentales del poo, nos permite reutilizar y flexibilizar codigo, a demas de encapsularl la logica, mientras que los objetos literales solo son un "cajon" que almacenan datos.
+3.- considero json el rey en el transporte de datos por el hecho de su gran adaptabilidad, facilidad y valocidad con la cual se pueden manejar los datos, actualmente presente en los servicios REST, que son utilizados en diferentes lenguajes, y dispositivos.
+    

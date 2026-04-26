@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad DOM</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Actividad de aprendizaje - DOM</h1>
+
+    <section class="card">
+      <h2>1) Repetir palabra</h2>
+      <div class="form-row">
+        <label for="palabra">Palabra:</label>
+        <input id="palabra" type="text" value="Hola" />
+      </div>
+      <div class="form-row">
+        <label for="veces">Cuántas veces:</label>
+        <input id="veces" type="number" min="1" value="8" />
+      </div>
+      <button id="btnRepetir" type="button">REPETIR</button>
+      <p id="resultadoRepetir" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>2) Aplicar color a texto</h2>
+      <div class="form-row">
+        <label for="colorTexto">Elija un color:</label>
+        <input id="colorTexto" type="color" value="#00ff00" />
+      </div>
+      <button id="btnAplicarColor" type="button">APLICAR</button>
+      <p id="parrafoColor" class="lorem">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Similique possimus incidunt ducimus officiis tempore blanditiis sapiente perferendis non.
+        Eligendi corrupti eveniet quae saepe eaque itaque labore fugiat tempora, consequatur quam?
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3) Ingrese un número</h2>
+      <div class="form-row">
+        <label for="numero">Ingrese un número:</label>
+        <input id="numero" type="number" min="1" value="5" />
+      </div>
+      <button id="btnGenerar" type="button">GENERAR</button>
+      <p id="resultadoNumero" class="result"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
