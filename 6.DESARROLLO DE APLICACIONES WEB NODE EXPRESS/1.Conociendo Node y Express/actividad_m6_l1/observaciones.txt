@@ -1,0 +1,2 @@
+La diferencia más notoria es que Node.js puro requiere configurar manualmente el módulo 'http' y escribir código extenso para manejar rutas y métodos, mientras que Express simplifica esto con métodos intuitivos como app.get() y un enrutador integrado. 
+Express trae ventajas como una sintaxis más facil de configurar, middleware para tareas intermedias (como autenticación o manejo de errores) y plugins listos para usar, acelerando entregas

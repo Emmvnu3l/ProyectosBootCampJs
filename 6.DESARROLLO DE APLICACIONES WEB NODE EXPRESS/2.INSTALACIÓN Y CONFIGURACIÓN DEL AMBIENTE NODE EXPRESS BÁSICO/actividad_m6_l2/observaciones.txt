@@ -1,0 +1,6 @@
+La principal diferencia es que blocking.js congela la ejecución mientras lee el archivo,
+mientras que nonblocking.js permite que el código continúe sin esperar. 
+Nodemon es útil
+porque recarga automáticamente los cambios, evitando reiniciar manualmente. 
+Moment
+simplifica el manejo de fechas con formatos consistentes, eliminando código repetitivo.
